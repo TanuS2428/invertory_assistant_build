@@ -1,0 +1,3 @@
+product_id,on_hand,lead_time_days,service_level,target_days
+COFFEE-250G,90,5,0.95,30
+TEA-100BAGS,45,7,0.95,30

@@ -1,0 +1,7 @@
+store,product_id,horizon_days,forecast_units,method,history_days,confidence,note
+Store 1,COFFEE-250G,7,94.5,2-day average fallback,2,low,"Short history; this is a simple baseline, not a trained-model forecast."
+Store 1,COFFEE-250G,15,202.5,2-day average fallback,2,low,"Short history; this is a simple baseline, not a trained-model forecast."
+Store 1,COFFEE-250G,30,405.0,2-day average fallback,2,low,"Short history; this is a simple baseline, not a trained-model forecast."
+Store 1,TEA-100BAGS,7,56.0,2-day average fallback,2,low,"Short history; this is a simple baseline, not a trained-model forecast."
+Store 1,TEA-100BAGS,15,120.0,2-day average fallback,2,low,"Short history; this is a simple baseline, not a trained-model forecast."
+Store 1,TEA-100BAGS,30,240.0,2-day average fallback,2,low,"Short history; this is a simple baseline, not a trained-model forecast."

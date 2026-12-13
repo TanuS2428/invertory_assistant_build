@@ -1,0 +1,3 @@
+store,product_id,on_hand,on_order,backorders,inventory_position,forecast_30_day_units,forecast_daily_units,lead_time_days,service_level,safety_stock,reorder_point,target_stock,suggested_order_qty,days_of_cover,status,requires_human_approval,forecast_confidence,forecast_method,note
+Store 1,COFFEE-250G,90.0,0.0,0.0,90.0,405.0,13.5,5.0,0.95,8,76,481,0,6.7,Healthy,False,low,2-day average fallback,"Short history; this is a simple baseline, not a trained-model forecast."
+Store 1,TEA-100BAGS,45.0,0.0,0.0,45.0,240.0,8.0,7.0,0.95,7,63,303,258,5.6,Reorder now,True,low,2-day average fallback,"Short history; this is a simple baseline, not a trained-model forecast."

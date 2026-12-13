@@ -1,0 +1,51 @@
+store,item,on_hand,forecast_30_day_units,forecast_daily_demand,lead_time_days,safety_stock,reorder_point,target_stock,suggested_order_qty,days_of_cover,status,requires_human_approval,assumption_note
+1,1,0,496.28,16.54,4,17,84,580,580,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,2,93,1368.92,45.63,5,28,257,1626,1533,2.0,Reorder now,True,SIMULATED: replace with real inventory data
+1,3,139,836.18,27.87,6,29,197,1033,894,5.0,Reorder now,True,SIMULATED: replace with real inventory data
+1,4,127,471.66,15.72,7,17,128,599,472,8.1,Reorder now,True,SIMULATED: replace with real inventory data
+1,5,193,420.02,14.0,8,23,136,556,0,13.8,Healthy,False,SIMULATED: replace with real inventory data
+1,6,1177,1333.91,44.46,9,51,452,1786,0,26.5,Healthy,False,SIMULATED: replace with real inventory data
+1,7,2005,1273.94,42.46,3,27,155,1429,0,47.2,Excess cover,False,SIMULATED: replace with real inventory data
+1,8,0,1707.27,56.91,4,34,262,1969,1969,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,9,76,1066.14,35.54,5,28,206,1272,1196,2.1,Reorder now,True,SIMULATED: replace with real inventory data
+1,10,286,1598.01,53.27,6,51,371,1969,1683,5.4,Reorder now,True,SIMULATED: replace with real inventory data
+1,11,423,1583.4,52.78,7,36,406,1989,0,8.0,Healthy,False,SIMULATED: replace with real inventory data
+1,12,752,1571.66,52.39,8,32,452,2023,0,14.4,Healthy,False,SIMULATED: replace with real inventory data
+1,13,1627,1826.21,60.87,9,56,604,2431,0,26.7,Healthy,False,SIMULATED: replace with real inventory data
+1,14,2040,1326.25,44.21,3,24,157,1483,0,46.1,Excess cover,False,SIMULATED: replace with real inventory data
+1,15,0,1909.29,63.64,4,35,290,2199,2199,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,16,40,545.51,18.18,5,25,116,662,622,2.2,Reorder now,True,SIMULATED: replace with real inventory data
+1,17,126,707.32,23.58,6,28,170,877,751,5.3,Reorder now,True,SIMULATED: replace with real inventory data
+1,18,523,1864.93,62.16,7,54,490,2355,0,8.4,Healthy,False,SIMULATED: replace with real inventory data
+1,19,442,898.07,29.94,8,33,273,1171,0,14.8,Healthy,False,SIMULATED: replace with real inventory data
+1,20,949,1111.77,37.06,9,46,380,1492,0,25.6,Healthy,False,SIMULATED: replace with real inventory data
+1,21,1362,870.83,29.03,3,23,111,981,0,46.9,Excess cover,False,SIMULATED: replace with real inventory data
+1,22,0,1714.56,57.15,4,42,271,1986,1986,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,23,45,636.03,21.2,5,15,122,758,713,2.1,Reorder now,True,SIMULATED: replace with real inventory data
+1,24,245,1380.0,46.0,6,43,319,1699,1454,5.3,Reorder now,True,SIMULATED: replace with real inventory data
+1,25,507,1767.47,58.92,7,51,464,2231,0,8.6,Healthy,False,SIMULATED: replace with real inventory data
+1,26,518,1082.66,36.09,8,45,334,1417,0,14.4,Healthy,False,SIMULATED: replace with real inventory data
+1,27,421,473.91,15.8,9,20,163,637,0,26.7,Healthy,False,SIMULATED: replace with real inventory data
+1,28,3030,1873.91,62.46,3,37,225,2099,0,48.5,Excess cover,False,SIMULATED: replace with real inventory data
+1,29,0,1598.61,53.29,4,30,244,1842,1842,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,30,61,883.2,29.44,5,20,168,1051,990,2.1,Reorder now,True,SIMULATED: replace with real inventory data
+1,31,222,1274.77,42.49,6,37,292,1567,1345,5.2,Reorder now,True,SIMULATED: replace with real inventory data
+1,32,273,998.33,33.28,7,35,268,1267,0,8.2,Healthy,False,SIMULATED: replace with real inventory data
+1,33,774,1603.22,53.44,8,40,468,2071,0,14.5,Healthy,False,SIMULATED: replace with real inventory data
+1,34,517,610.85,20.36,9,31,215,826,0,25.4,Healthy,False,SIMULATED: replace with real inventory data
+1,35,2276,1495.17,49.84,3,22,172,1667,0,45.7,Excess cover,False,SIMULATED: replace with real inventory data
+1,36,0,1714.41,57.15,4,38,267,1982,1982,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,37,44,650.86,21.7,5,23,132,783,739,2.0,Reorder now,True,SIMULATED: replace with real inventory data
+1,38,313,1750.39,58.35,6,50,401,2151,1838,5.4,Reorder now,True,SIMULATED: replace with real inventory data
+1,39,267,978.23,32.61,7,36,265,1243,0,8.2,Healthy,False,SIMULATED: replace with real inventory data
+1,40,307,612.91,20.43,8,25,189,802,0,15.0,Healthy,False,SIMULATED: replace with real inventory data
+1,41,431,479.74,15.99,9,25,169,649,0,27.0,Healthy,False,SIMULATED: replace with real inventory data
+1,42,1145,732.23,24.41,3,16,90,822,0,46.9,Excess cover,False,SIMULATED: replace with real inventory data
+1,43,0,1127.53,37.58,4,28,179,1306,1306,0.0,Out of stock,True,SIMULATED: replace with real inventory data
+1,44,47,665.95,22.2,5,25,136,802,755,2.1,Reorder now,True,SIMULATED: replace with real inventory data
+1,45,313,1808.58,60.29,6,43,405,2214,1901,5.2,Reorder now,True,SIMULATED: replace with real inventory data
+1,46,357,1285.57,42.85,7,36,336,1622,0,8.3,Healthy,False,SIMULATED: replace with real inventory data
+1,47,223,470.1,15.67,8,16,142,612,0,14.2,Healthy,False,SIMULATED: replace with real inventory data
+1,48,996,1134.89,37.83,9,32,373,1508,0,26.3,Healthy,False,SIMULATED: replace with real inventory data
+1,49,1058,681.92,22.73,3,14,83,765,0,46.5,Excess cover,False,SIMULATED: replace with real inventory data
+1,50,0,1473.48,49.12,4,38,235,1708,1708,0.0,Out of stock,True,SIMULATED: replace with real inventory data
